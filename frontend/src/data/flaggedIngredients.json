@@ -1,0 +1,152 @@
+{
+  "tartrazine": {
+    "aliases": ["tartrazine", "E102", "FD&C Yellow 5"],
+    "description": "Artificial yellow color. Linked to hyperactivity in children.",
+    "severity": "high"
+  },
+  "sunset_yellow": {
+    "aliases": ["sunset yellow", "E110", "FD&C Yellow 6"],
+    "description": "Artificial orange color. Linked to hyperactivity and allergic reactions.",
+    "severity": "high"
+  },
+  "tbhq": {
+    "aliases": ["TBHQ", "E319", "tertiary butylhydroquinone"],
+    "description": "Petroleum-derived preservative. Controversial safety profile.",
+    "severity": "high"
+  },
+  "bha": {
+    "aliases": ["BHA", "E320", "butylated hydroxyanisole"],
+    "description": "Synthetic antioxidant. Classified as possible carcinogen by IARC.",
+    "severity": "high"
+  },
+  "bht": {
+    "aliases": ["BHT", "E321", "butylated hydroxytoluene"],
+    "description": "Synthetic antioxidant. Potential endocrine disruptor.",
+    "severity": "medium"
+  },
+  "palm_oil": {
+    "aliases": ["palm oil", "palmolein", "palm fat", "palm kernel oil"],
+    "description": "High in saturated fat. Major environmental and deforestation concerns.",
+    "severity": "medium"
+  },
+  "hfcs": {
+    "aliases": ["high-fructose corn syrup", "HFCS", "glucose-fructose syrup", "isoglucose"],
+    "description": "Linked to obesity and insulin resistance.",
+    "severity": "high"
+  },
+  "sodium_benzoate": {
+    "aliases": ["sodium benzoate", "E211"],
+    "description": "Preservative. Can form benzene when combined with vitamin C.",
+    "severity": "medium"
+  },
+  "potassium_sorbate": {
+    "aliases": ["potassium sorbate", "E202"],
+    "description": "Preservative. Generally safe but may cause skin sensitivity.",
+    "severity": "low"
+  },
+  "msg": {
+    "aliases": ["monosodium glutamate", "MSG", "E621"],
+    "description": "Flavor enhancer. Some people report sensitivity reactions.",
+    "severity": "low"
+  },
+  "aspartame": {
+    "aliases": ["aspartame", "E951"],
+    "description": "Artificial sweetener. WHO classified as possibly carcinogenic.",
+    "severity": "high"
+  },
+  "sucralose": {
+    "aliases": ["sucralose", "E955"],
+    "description": "Artificial sweetener. May affect gut microbiome.",
+    "severity": "medium"
+  },
+  "acesulfame_k": {
+    "aliases": ["acesulfame potassium", "acesulfame K", "E950"],
+    "description": "Artificial sweetener. Limited long-term safety data.",
+    "severity": "medium"
+  },
+  "sodium_nitrite": {
+    "aliases": ["sodium nitrite", "E250"],
+    "description": "Preservative in processed meats. Can form carcinogenic nitrosamines.",
+    "severity": "high"
+  },
+  "sodium_nitrate": {
+    "aliases": ["sodium nitrate", "E251"],
+    "description": "Preservative. Converts to sodium nitrite in the body.",
+    "severity": "high"
+  },
+  "caramel_color": {
+    "aliases": ["caramel colour", "caramel color", "E150d", "E150a", "E150b", "E150c"],
+    "description": "Certain types (E150c, E150d) may contain 4-MEI, a potential carcinogen.",
+    "severity": "medium"
+  },
+  "calcium_propionate": {
+    "aliases": ["calcium propionate", "E282"],
+    "description": "Bread preservative. Some studies link to behavioral changes in children.",
+    "severity": "low"
+  },
+  "carrageenan": {
+    "aliases": ["carrageenan", "E407"],
+    "description": "Thickener from seaweed. May cause gut inflammation in some people.",
+    "severity": "medium"
+  },
+  "polysorbate_80": {
+    "aliases": ["polysorbate 80", "E433"],
+    "description": "Emulsifier. May affect gut barrier and promote inflammation.",
+    "severity": "medium"
+  },
+  "titanium_dioxide": {
+    "aliases": ["titanium dioxide", "E171"],
+    "description": "White color additive. Banned in EU food since 2022 due to genotoxicity concerns.",
+    "severity": "high"
+  },
+  "brilliant_blue": {
+    "aliases": ["brilliant blue", "E133", "FD&C Blue 1"],
+    "description": "Artificial blue color. Linked to allergic reactions.",
+    "severity": "medium"
+  },
+  "allura_red": {
+    "aliases": ["allura red", "E129", "FD&C Red 40"],
+    "description": "Artificial red color. Most common artificial dye. Linked to hyperactivity.",
+    "severity": "high"
+  },
+  "erythrosine": {
+    "aliases": ["erythrosine", "E127", "FD&C Red 3"],
+    "description": "Artificial red color. Thyroid concerns. Banned in cosmetics.",
+    "severity": "high"
+  },
+  "carmoisine": {
+    "aliases": ["carmoisine", "E122", "azorubine"],
+    "description": "Artificial red color. Linked to hyperactivity in children.",
+    "severity": "high"
+  },
+  "ponceau_4r": {
+    "aliases": ["ponceau 4R", "E124"],
+    "description": "Artificial red color. Banned in USA and Norway.",
+    "severity": "high"
+  },
+  "sodium_metabisulphite": {
+    "aliases": ["sodium metabisulphite", "E223", "sodium metabisulfite"],
+    "description": "Preservative/dough conditioner. Can trigger asthma in sensitive individuals.",
+    "severity": "medium"
+  },
+  "potassium_bromate": {
+    "aliases": ["potassium bromate", "E924"],
+    "description": "Flour improver. Classified as possibly carcinogenic. Banned in many countries.",
+    "severity": "high"
+  },
+  "trans_fat": {
+    "aliases": ["partially hydrogenated vegetable oil", "partially hydrogenated fat", "vanaspati", "dalda"],
+    "description": "Artificial trans fat. Strongly linked to heart disease. WHO target: eliminate by 2023.",
+    "severity": "high"
+  },
+  "maida": {
+    "aliases": ["maida", "refined wheat flour", "all purpose flour"],
+    "description": "Refined flour stripped of fiber and nutrients. High glycemic index.",
+    "severity": "low"
+  },
+  "invert_sugar": {
+    "aliases": ["invert sugar", "invert sugar syrup", "invert syrup"],
+    "description": "Liquid sugar. Rapidly absorbed, spikes blood sugar.",
+    "severity": "low"
+  }
+}

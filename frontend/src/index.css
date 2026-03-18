@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Safe area insets for notched phones */
+html {
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+/* Prevent pull-to-refresh on mobile */
+body {
+  overscroll-behavior-y: contain;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Fix input zoom on iOS (font-size < 16px triggers zoom) */
+input[type="text"],
+input[type="search"],
+input[type="number"] {
+  font-size: 16px;
+}
